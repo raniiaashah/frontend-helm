@@ -7,6 +7,6 @@ image:
 
 service:
   type: NodePort
-  port: 80
-  targetPort: 80
-  nodePort: 30080
+  port: 8501
+  targetPort: 8501
+  nodePort: 30851
