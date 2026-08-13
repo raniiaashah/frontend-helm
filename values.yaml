@@ -1,0 +1,12 @@
+replicaCount: 1
+
+image:
+  repository: malikzohaib1482/frantend
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: NodePort
+  port: 80
+  targetPort: 80
+  nodePort: 30080
